@@ -1,0 +1,3 @@
+## 为什么有些地方要使用function而不是箭头函数
+
+因为箭头函数会绑定this指向从而导致不能进行修改，相当于function定义的函数bind化(bind后的函数将对call/apply/bind无效)
